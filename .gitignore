@@ -1,0 +1,7 @@
+*.class
+*.jar
+*.war
+build/
+dist/
+.DS_Store
+Thumbs.db
